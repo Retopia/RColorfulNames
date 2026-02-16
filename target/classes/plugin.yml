@@ -1,0 +1,11 @@
+name: RColorfulNames
+main: com.retopia.rcolorfulnames.RColorfulNames
+version: 1.0
+api-version: 1.21
+website: https://github.com/Retopia/RColorfulNames
+description: Allows players to rename items with colorful names using an anvil.
+author: Retopia
+permissions:
+  rcolorfulnames.use:
+    description: Allows the player to use colored names when renaming items.
+    default: true
